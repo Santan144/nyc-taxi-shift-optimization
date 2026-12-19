@@ -1,7 +1,9 @@
 # NYC Taxi Shift & Revenue Optimization Analysis
 
 **Tools:** Google Sheets, Tableau, Google Slides
+
 **Dataset:** 208,658 cleaned NYC TLC trip records (Tuesday & Thursday)  
+
 **Deliverables:** Presentation Deck (`PDF`), Full Workbook (`Google Sheets`)
 
 ## Resources & Files
