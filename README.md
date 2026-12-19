@@ -1,9 +1,12 @@
-# nyc-taxi-shift-optimization
 # NYC Taxi Shift & Revenue Optimization Analysis
 
-**Tools:** Google Sheets, Tableau, Google Slides  
+**Tools:** Google Sheets, Tableau, Google Slides
 **Dataset:** 208,658 cleaned NYC TLC trip records (Tuesday & Thursday)  
-**Deliverables:** Presentation Deck (`PDF`), Workbook (`NYC_Taxi_Shift_&_Revenue.xlsx`)
+**Deliverables:** Presentation Deck (`PDF`), Full Workbook (`Google Sheets`)
+
+## Resources & Files
+* 📊 **[View Full Analysis Workbook (Google Sheets)](https://docs.google.com/spreadsheets/d/1aIaMk6TUU7BDRBx3XqIBb2tH5wm04k5iy4hFnUOtxx8/edit?usp=sharing)** — Contains all four tabs (`Analysis_Summary`, `Raw_Data`, `Cleaned_Data`, and `Cleaning_Log`).
+* 📄 **Presentation Slides (`PDF`)** — Included in this repository above.
 
 ## Overview
 Taxi drivers and fleet managers face a constant trade-off between **passenger volume** and **hourly earning efficiency**. High-demand windows often bring heavy traffic congestion that lowers hourly pay, while quieter periods can offer faster rides with fewer pickups. This capstone evaluates real NYC trip data to identify when and under what ride profiles drivers maximize revenue per hour.
